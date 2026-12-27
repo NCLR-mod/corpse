@@ -1,0 +1,13 @@
+id = "corpse"
+name = "Corpse (遗体)"
+version = "1.0.2"
+description = "死亡遗体模组：玩家死亡时不让原版掉落散落，而是在死亡地点放置可交互的遗体方块，保存全部背包物品（含盔甲、副手，最多 54 组），右键打开 9×6 容器界面取回。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "11c6c8a9421f50acd33b4e4d623aff444f354592de468460306beeb232dcbaad89cb93a6e576f23e847a5308758d0737456a8954d7343ffb163fdabc5853e73b"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
